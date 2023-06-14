@@ -14,12 +14,12 @@ Atividade - Tutorial Mudar Imagem no VSCode
 - No novo documento "index.html" iremos construir a base da pagina para que ela possa ser exibida, então coloque:
 
 "
-     !DOCTYPE html>
-    <html>
-    <body>
+       !DOCTYPE html>
+       <html>
+       <body>
 
-    <h1> </h1>
+       <h1> </h1>
 
   
-    </body>
-    </html> "
+       </body>
+       </html> "
