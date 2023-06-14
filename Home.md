@@ -19,7 +19,7 @@ Atividade - Tutorial Mudar Imagem no VSCode
 
 
 
-         `  !DOCTYPE html>`
+           `!DOCTYPE html>`
 
 
 
@@ -42,4 +42,4 @@ Atividade - Tutorial Mudar Imagem no VSCode
 
 
 
-           `</html> "`
+           `</html>`
